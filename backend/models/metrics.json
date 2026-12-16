@@ -1,0 +1,235 @@
+{
+  "deployed_model": "XGBoost",
+  "best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 7,
+    "n_estimators": 400
+  },
+  "dataset": {
+    "records": 5875,
+    "patients": 42,
+    "features": 19,
+    "train_rows": 4700,
+    "test_rows": 1175
+  },
+  "random_split": {
+    "SVR": {
+      "r2": 0.9459,
+      "mae": 1.647,
+      "rmse": 2.448,
+      "cv_r2_mean": 0.9394,
+      "cv_r2_std": 0.0039
+    },
+    "Random Forest": {
+      "r2": 0.9947,
+      "mae": 0.454,
+      "rmse": 0.769,
+      "cv_r2_mean": 0.9939,
+      "cv_r2_std": 0.0006
+    },
+    "Gradient Boosting": {
+      "r2": 0.9932,
+      "mae": 0.631,
+      "rmse": 0.866,
+      "cv_r2_mean": 0.9923,
+      "cv_r2_std": 0.0007
+    },
+    "Extra Trees": {
+      "r2": 0.9956,
+      "mae": 0.399,
+      "rmse": 0.699,
+      "cv_r2_mean": 0.9949,
+      "cv_r2_std": 0.0005
+    },
+    "XGBoost": {
+      "r2": 0.9938,
+      "mae": 0.537,
+      "rmse": 0.832,
+      "cv_r2_mean": 0.9943,
+      "cv_r2_std": 0.0006
+    }
+  },
+  "subject_split": {
+    "SVR": {
+      "r2": 0.7317,
+      "mae": 3.735,
+      "rmse": 4.715
+    },
+    "Random Forest": {
+      "r2": 0.7788,
+      "mae": 3.125,
+      "rmse": 4.281
+    },
+    "Gradient Boosting": {
+      "r2": 0.877,
+      "mae": 2.357,
+      "rmse": 3.192
+    },
+    "Extra Trees": {
+      "r2": 0.734,
+      "mae": 3.375,
+      "rmse": 4.695
+    },
+    "XGBoost": {
+      "r2": 0.8048,
+      "mae": 2.922,
+      "rmse": 4.021
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "motor_UPDRS",
+      "importance": 0.8137474060058594
+    },
+    {
+      "feature": "sex",
+      "importance": 0.08119970560073853
+    },
+    {
+      "feature": "age",
+      "importance": 0.060990530997514725
+    },
+    {
+      "feature": "DFA",
+      "importance": 0.012413263320922852
+    },
+    {
+      "feature": "RPDE",
+      "importance": 0.00602406682446599
+    },
+    {
+      "feature": "Jitter(Abs)",
+      "importance": 0.0037165270186960697
+    },
+    {
+      "feature": "HNR",
+      "importance": 0.0036604858469218016
+    },
+    {
+      "feature": "Shimmer:APQ3",
+      "importance": 0.0033732489682734013
+    },
+    {
+      "feature": "Shimmer:DDA",
+      "importance": 0.0026655972469598055
+    },
+    {
+      "feature": "PPE",
+      "importance": 0.0021716076880693436
+    },
+    {
+      "feature": "Shimmer:APQ5",
+      "importance": 0.0018460664432495832
+    },
+    {
+      "feature": "Shimmer:APQ11",
+      "importance": 0.001648116041906178
+    },
+    {
+      "feature": "Jitter:RAP",
+      "importance": 0.0012923366157338023
+    },
+    {
+      "feature": "NHR",
+      "importance": 0.0010975126642733812
+    },
+    {
+      "feature": "Jitter:PPQ5",
+      "importance": 0.000983732403255999
+    },
+    {
+      "feature": "Jitter:DDP",
+      "importance": 0.0009284816915169358
+    },
+    {
+      "feature": "Shimmer(dB)",
+      "importance": 0.0009128618403337896
+    },
+    {
+      "feature": "Shimmer",
+      "importance": 0.0006975745200179517
+    },
+    {
+      "feature": "Jitter(%)",
+      "importance": 0.0006309460732154548
+    }
+  ],
+  "shap_importance": [
+    {
+      "feature": "motor_UPDRS",
+      "importance": 8.050856590270996
+    },
+    {
+      "feature": "age",
+      "importance": 1.0341688394546509
+    },
+    {
+      "feature": "sex",
+      "importance": 0.2992747724056244
+    },
+    {
+      "feature": "DFA",
+      "importance": 0.2736915647983551
+    },
+    {
+      "feature": "Jitter(Abs)",
+      "importance": 0.1516031175851822
+    },
+    {
+      "feature": "RPDE",
+      "importance": 0.07918919622898102
+    },
+    {
+      "feature": "HNR",
+      "importance": 0.06918609887361526
+    },
+    {
+      "feature": "PPE",
+      "importance": 0.06695971637964249
+    },
+    {
+      "feature": "NHR",
+      "importance": 0.05411897599697113
+    },
+    {
+      "feature": "Shimmer:APQ11",
+      "importance": 0.05241634324193001
+    },
+    {
+      "feature": "Shimmer:APQ3",
+      "importance": 0.04202616214752197
+    },
+    {
+      "feature": "Jitter(%)",
+      "importance": 0.04055942967534065
+    },
+    {
+      "feature": "Shimmer:APQ5",
+      "importance": 0.03658156096935272
+    },
+    {
+      "feature": "Jitter:RAP",
+      "importance": 0.03557835891842842
+    },
+    {
+      "feature": "Jitter:PPQ5",
+      "importance": 0.03388277441263199
+    },
+    {
+      "feature": "Shimmer",
+      "importance": 0.031210046261548996
+    },
+    {
+      "feature": "Shimmer(dB)",
+      "importance": 0.030126262456178665
+    },
+    {
+      "feature": "Jitter:DDP",
+      "importance": 0.014574109576642513
+    },
+    {
+      "feature": "Shimmer:DDA",
+      "importance": 0.013643044978380203
+    }
+  ]
+}
