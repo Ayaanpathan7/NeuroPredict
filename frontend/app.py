@@ -12,7 +12,10 @@ import plotly.graph_objects as go
 import requests
 import streamlit as st
 
-API_URL = os.getenv("NEUROPREDICT_API", "http://127.0.0.1:8000")
+API_URL = os.getenv(
+    "NEUROPREDICT_API",
+    "https://neuropredict-backend-1wsv.onrender.com"
+).rstrip("/")
 
 SEVERITY_COLOURS = {
     "Very Mild": "green",
